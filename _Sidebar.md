@@ -7,13 +7,6 @@
 
 ## Features
 
-## Reference
-* Requests
-* Events
-<!--* Objects
-* Lookup Tables / Enums
-* Entities-->
-
 ## Community
 * Conduct
 * Contributing
@@ -24,6 +17,11 @@
 * Getting Started
 * NPM/Publishing
 * Checklist
+* References
+  * Requests
+  * Events
+  <!--* Lookup Tables / Enums
+  * Entities-->
 
 <!--## Plugins
 * [[Quick Start|Plugin Quick Start]]
