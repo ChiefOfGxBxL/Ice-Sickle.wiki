@@ -20,8 +20,8 @@
 * References
   * [[Requests]]
   * Events
-  <!--* Lookup Tables / Enums
-  * Entities-->
+  * Enumerations
+  <!--* Entities-->
 
 <!--## Plugins
 * [[Quick Start|Plugin Quick Start]]
