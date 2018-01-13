@@ -4,34 +4,32 @@ Requests are events sent to the application to perform a key action, like adding
 [Project](#project) ▪ [Object Editor](#object-editor) ▪ [Triggers](#triggers) ▪ [Windows](#windows) ▪ [Imports](#imports) ▪ [Misc](#misc)
 
 ### Project
- * createNewProject
- * requestOpenProject
- * requestSaveProject
- * requestCompileProject
- * requestOpenProjectMap
+ * newProject
+ * saveProject
+ * compileProject
  * loadProject
  * requestProject
- * requestIdCounter
  * updateMapInfo
 
 ### Object Editor
- * newCustomObject
- * patchProjectObject
+ * newObject
+ * editObject
+ * requestIdCounter
 
 ### Triggers
- * requestTriggers
- * updateTrigger
  * newTrigger
+ * editTrigger
+ * requestTriggers
  * requestScriptingLanguages
 
 ### Windows
+ * openWindow
  * registerWindow
- * requestOpenWindow
 
 ### Imports
+ * newImport
+ * editImport
  * requestImportList
- * importFile
- * updateImport
 
 ### Misc
  * requestUserInput
