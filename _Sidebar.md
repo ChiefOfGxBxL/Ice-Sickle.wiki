@@ -15,13 +15,13 @@
 
 ## Extensions
 * Getting Started
-* NPM/Publishing
-* Checklist
 * References
   * [[Requests]]
   * Events
   * Enumerations
   <!--* Entities-->
+* Checklist
+* NPM/Publishing
 
 <!--## Plugins
 * [[Quick Start|Plugin Quick Start]]
